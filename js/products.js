@@ -140,8 +140,8 @@ window.GOGO_PRODUCTS = [
     category: 'matcha-powder',
     name: 'ماتشا عضوية',
     price: '60 sr',
-    image: 'assets/products/matcha-organic.jpg',
-    gallery: ['assets/products/matcha-organic.jpg', 'assets/products/matcha-organic-box.jpg'],
+    image: 'assets/products/matcha-box.jpg',
+    gallery: ['assets/products/matcha-box.jpg', 'assets/products/matcha-organic.jpg'],
     contents: '30 غ',
     boxContents: ['ماتشا ٣٠غ', 'ملصقات', 'ورد أو فراشة', 'بالون النجمة']
   }
