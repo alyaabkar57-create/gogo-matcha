@@ -31,8 +31,8 @@
 
   var LOGO = '<img src="assets/gogo-matcha-logo.png" alt="GoGo Matcha – جوجو ماتشا">';
 
-  var WHATSAPP_NUMBER = '9665591583902';
-  var PHONE_DISPLAY = '+9665591583902';
+  var WHATSAPP_NUMBER = '966591583902';
+  var PHONE_DISPLAY = '+966 59 158 3902';
   var INSTAGRAM = 'gogo_matcha676';
 
   function escapeHtml(value) {
@@ -134,7 +134,7 @@
         '<nav class="footer__nav" aria-label="روابط الصفحات">' + navHtml + '</nav>' +
         '<div class="footer__contact">' +
           '<span class="footer__contact-title">تواصل معنا</span>' +
-          '<a href="tel:' + PHONE_DISPLAY + '"><span class="footer__contact-label">الهاتف:</span> <span dir="ltr">' + PHONE_DISPLAY + '</span></a>' +
+          '<a href="tel:+' + WHATSAPP_NUMBER + '"><span class="footer__contact-label">الهاتف:</span> <span dir="ltr">' + PHONE_DISPLAY + '</span></a>' +
           '<a href="https://wa.me/' + WHATSAPP_NUMBER + '" target="_blank" rel="noopener noreferrer"><span class="footer__contact-label">واتساب:</span> <span dir="ltr">' + PHONE_DISPLAY + '</span></a>' +
           '<a href="https://instagram.com/' + INSTAGRAM + '" target="_blank" rel="noopener noreferrer"><span class="footer__contact-label">إنستغرام:</span> <span dir="ltr">@' + INSTAGRAM + '</span></a>' +
           '<div class="footer__location">' +
