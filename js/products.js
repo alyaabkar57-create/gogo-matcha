@@ -11,6 +11,7 @@
    name          : اسم المنتج
    price         : السعر (نص)
    image         : مسار الصورة داخل مجلد assets/products/ (اتركه فارغاً إن لم تتوفر الصورة بعد)
+   gallery       : مصفوفة مسارات صور إضافية تظهر في صفحة التفاصيل (اختياري)
    description   : وصف مختصر
    ingredients   : المكونات (نص أو مصفوفة)
    contents      : حجم الكوب للمشروبات الجاهزة، والكمية لبودرة الماتشا (نص أو مصفوفة)
@@ -133,5 +134,15 @@ window.GOGO_PRODUCTS = [
     image: 'assets/products/matcha-salted-vanilla.jpg',
     ingredients: 'سيرب الفانيلا + حليب + فوم بنكهة الفانيلا + سي سولت',
     contents: '500 مل'
+  },
+  {
+    id: 'matcha-organic',
+    category: 'matcha-powder',
+    name: 'ماتشا عضوية',
+    price: '60 sr',
+    image: 'assets/products/matcha-organic.jpg',
+    gallery: ['assets/products/matcha-organic.jpg', 'assets/products/matcha-organic-box.jpg'],
+    contents: '30 غ',
+    boxContents: ['ماتشا ٣٠غ', 'ملصقات', 'ورد أو فراشة', 'بالون النجمة']
   }
 ];

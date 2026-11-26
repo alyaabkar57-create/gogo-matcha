@@ -284,8 +284,13 @@
       document.title = product.name + ' | GoGo Matcha – جوجو ماتشا';
     }
 
-    var media = product.image
-      ? '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.name || '') + '">'
+    var gallery = Array.isArray(product.gallery) && product.gallery.length
+      ? product.gallery
+      : (product.image ? [product.image] : []);
+    var media = gallery.length
+      ? '<span class="detail-media__grid">' + gallery.map(function (src) {
+          return '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(product.name || '') + '">';
+        }).join('') + '</span>'
       : '<span class="media-placeholder">' +
           '<span class="media-placeholder__circle" aria-hidden="true"></span>' +
           '<span class="media-placeholder__label">ستضاف الصورة قريباً</span>' +
@@ -305,7 +310,8 @@
       'target="_blank" rel="noopener noreferrer">اطلب عبر واتساب' + ARROW + '</a>';
 
     mount.innerHTML =
-      '<a class="detail-media" href="#product-details" aria-label="عرض تفاصيل ' +
+      '<a class="detail-media' + (gallery.length > 1 ? ' detail-media--gallery' : '') +
+        '" href="#product-details" aria-label="عرض تفاصيل ' +
         escapeHtml(product.name || 'المنتج') + '">' +
         media +
         '<span class="detail-media__arrow" aria-hidden="true">' + ARROW + '</span>' +

@@ -671,6 +671,25 @@ a:hover .icon-arrow { transform: translateX(-5px); }
   background: linear-gradient(135deg, var(--sage-soft), var(--cream-soft));
   text-decoration: none;
 }
+.detail-media__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  height: 100%;
+}
+
+.detail-media--gallery { aspect-ratio: auto; }
+.detail-media--gallery .detail-media__grid {
+  grid-template-columns: 1fr;
+  height: auto;
+  gap: 16px;
+}
+.detail-media--gallery .detail-media__grid img {
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
+
 .detail-media img {
   width: 100%;
   height: 100%;
